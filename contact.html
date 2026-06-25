@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Registration Form</h1>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" pattern="[0-9]{10}" required>
+
+        <label>Date</label>
+        <input type="date" required>
+
+        <label>Course</label>
+        <select required>
+            <option value="">Select</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select>
+
+        <p>Gender</p>
+
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <p>Interests</p>
+
+        <input type="checkbox"> Programming
+        <input type="checkbox"> AI
+        <input type="checkbox"> Web Development
+
+        <br><br>
+
+        <textarea rows="5" placeholder="Message"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</div>
+
+</body>
+</html>
